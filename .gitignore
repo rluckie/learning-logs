@@ -39,3 +39,9 @@ htmlcov/
 build/
 dist/
 *.egg-info/
+
+# Project-specific virtual environment
+ll_env/
+
+# Collected static files
+staticfiles/
